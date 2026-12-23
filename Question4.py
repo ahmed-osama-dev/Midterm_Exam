@@ -92,6 +92,8 @@ print("Best F1-score:", round(best_model['F1-score'], 4))
 # It helps compare models and find a good balance between both metrics.
 
 #4. Conclusion
-
-#SVM is the best model because it achieved the highest F1-score (0.9861) and the highest accuracy (0.9825).
-# It misclassified only 2 of 114 test samples.
+# SVM is the best model because it achieved the highest F1-score (0.9861)
+# and the highest accuracy (0.9825). It misclassified only 2 of 114 test samples.
+# KNN ranked second (F1-score = 0.9796, 3 errors). It had the highest recall (1.0),
+# but lower precision (0.9600) than SVM.
+# Random Forest had the lowest performance (F1-score = 0.9655, 5 errors).

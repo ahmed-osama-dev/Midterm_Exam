@@ -59,6 +59,9 @@ print(classification_report(
 #Used for final evaluation. | Used for tuning and validation.
 
 #4. Conclusion
-#GridSearchCV helps find the best Random Forest parameters by testing different combinations.
- #Cross-validation improves the reliability of model selection,
- # and the final model is evaluated using the test dataset.
+# GridSearchCV helps find the best Random Forest parameters by testing different combinations.
+# The best parameters were max_depth=3, min_samples_split=2 and n_estimators=50.
+# The model achieved 95.83% cross-validation accuracy and 96.67% test accuracy
+# (29 of 30 samples were classified correctly). The close results suggest that
+# the model generalizes well to unseen data.
+ 
